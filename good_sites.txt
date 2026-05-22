@@ -1,0 +1,5 @@
+사이트 꿀팀
+maven repository		의존성 확인 사이트
+gitignore.io		깃이그노어 만들어주는 사이트
+https://www.w3schools.com/		언어들 명령어 다 있는 사이트
+https://jsonplaceholder.typicode.com/todos		json 예제 사이트 (todos 빼면 홈페이지나옴)
